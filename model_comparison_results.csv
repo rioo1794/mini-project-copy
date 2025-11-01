@@ -1,0 +1,2 @@
+Model,Accuracy,Loss,Parameters,Time (min)
+VGG16,0.9168,0.2712,"15,114,053",268.3

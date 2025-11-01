@@ -1,0 +1,176 @@
+.instructions-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  min-height: 100vh;
+}
+
+.instructions-container h1 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 40px;
+}
+
+.instructions-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  margin-bottom: 50px;
+}
+
+.instruction-card {
+  background: #f8f9fa;
+  padding: 30px;
+  border-radius: 15px;
+  border-left: 4px solid #667eea;
+  transition: transform 0.3s ease;
+}
+
+.instruction-card:hover {
+  transform: translateY(-5px);
+}
+
+.instruction-icon {
+  font-size: 3rem;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.instruction-card h3 {
+  color: #333;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.instruction-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.instruction-card li {
+  padding: 8px 0;
+  border-bottom: 1px solid #e9ecef;
+  color: #666;
+  display: flex;
+  align-items: center;
+}
+
+.instruction-card li:before {
+  content: '✓';
+  color: #28a745;
+  font-weight: bold;
+  margin-right: 10px;
+}
+
+.instruction-card li:last-child {
+  border-bottom: none;
+}
+
+.important-notes {
+  margin-bottom: 50px;
+}
+
+.important-notes h3 {
+  color: #333;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.notes-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.note-item {
+  padding: 20px;
+  border-radius: 10px;
+  border-left: 4px solid;
+}
+
+.note-item.warning {
+  background: #fff3cd;
+  border-left-color: #ffc107;
+}
+
+.note-item.info {
+  background: #d1ecf1;
+  border-left-color: #17a2b8;
+}
+
+.note-item.success {
+  background: #d4edda;
+  border-left-color: #28a745;
+}
+
+.note-item strong {
+  display: block;
+  margin-bottom: 10px;
+  font-size: 1rem;
+}
+
+.note-item p {
+  margin: 0;
+  color: #666;
+  line-height: 1.5;
+}
+
+.supported-conditions h3 {
+  color: #333;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.conditions-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 15px;
+}
+
+.condition-item {
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  background: white;
+  border: 2px solid #e1e5e9;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+}
+
+.condition-item:hover {
+  border-color: #667eea;
+  transform: translateY(-2px);
+}
+
+.condition-name {
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 5px;
+  font-size: 1.1rem;
+}
+
+.condition-desc {
+  color: #666;
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .instructions-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .notes-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .conditions-list {
+    grid-template-columns: 1fr;
+  }
+
+  .instruction-card {
+    padding: 20px;
+  }
+}

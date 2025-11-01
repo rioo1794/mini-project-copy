@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+*.egg-info/
+
+# ML Models (too large for Git)
+*.h5
+*.pkl
+ml_training/data/
+ml_training/models/
+backend/ml_models/*.h5
+backend/ml_models/*.pkl
+
+# Uploads & Reports
+backend/uploads/
+backend/reports/
+
+# Database
+backend/instance/
+*.db
+*.sqlite
+
+# Environment variables
+.env
+backend/.env
+frontend/.env
+
+# Node.js
+node_modules/
+frontend/build/
+npm-debug.log*
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
